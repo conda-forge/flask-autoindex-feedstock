@@ -1,6 +1,6 @@
 {% set name = "Flask-AutoIndex" %}
-{% set version = "0.6.2" %}
-{% set hash = "af2cdb34eefe6edbf43ce19200880829e8c2df3598000e75dc63c9b7e3478706" %}
+{% set version = "0.7.1" %}
+{% set hash = "55ec8dd0fd0319d06badda974e0906278af46d8ffacf7a141c76607805888340" %}
 {% set build = 0 %}
 
 package:
@@ -8,7 +8,7 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') | lower }}-{{ version }}.tar.gz
   sha256: {{ hash }}
 
 build:
